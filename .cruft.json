@@ -1,0 +1,31 @@
+{
+  "template": "https://github.com/arnesor/uv-template.git",
+  "commit": "46beff590594883c01f441b79f4c388f342c0a95",
+  "checkout": "v1.0.0",
+  "context": {
+    "cookiecutter": {
+      "project_name": "uv-template-instance",
+      "package_name": "uv_template_instance",
+      "friendly_name": "Uv Template Instance",
+      "copyright_owner": "Arne Sørli",
+      "copyright_year": "2026",
+      "author": "Arne Sørli",
+      "email": "arnesor@users.noreply.github.com",
+      "github_organization": "arnesor",
+      "version": "0.0.0",
+      "license": "MIT",
+      "development_status": "Development Status :: 4 - Beta",
+      "code_quality_level": "Medium",
+      "_copy_without_render": [
+        "*.rst_t"
+      ],
+      "_jinja2_env_vars": {
+        "lstrip_blocks": true,
+        "trim_blocks": true
+      },
+      "_template": "https://github.com/arnesor/uv-template.git",
+      "_commit": "46beff590594883c01f441b79f4c388f342c0a95"
+    }
+  },
+  "directory": null
+}
